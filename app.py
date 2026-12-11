@@ -13,6 +13,27 @@ st.set_page_config(
     layout="wide"
 )
 
+import matplotlib.pyplot as plt
+
+# Đồng bộ font Times New Roman cho các biểu đồ Matplotlib (có font dự phòng cho Linux/Cloud)
+plt.rcParams["font.family"] = "serif"
+plt.rcParams["font.serif"] = ["Times New Roman", "DejaVu Serif"]
+
+# Đổi font giao diện Streamlit sang Times New Roman (giữ nguyên icon, công thức LaTeX và code)
+st.markdown(
+    """
+    <style>
+    html, body, .stApp, [data-testid="stAppViewContainer"], [data-testid="stSidebar"],
+    h1, h2, h3, h4, h5, h6, p, li, label, th, td, input, select, textarea,
+    [data-testid="stMetricValue"], [data-testid="stMetricLabel"], [data-testid="stMetricDelta"],
+    button[data-baseweb="tab"] p {
+        font-family: 'Times New Roman', Times, serif !important;
+    }
+    </style>
+    """,
+    unsafe_allow_html=True,
+)
+
 sns.set_theme(style="whitegrid")
 
 # --- TẢI MÔ HÌNH & DỮ LIỆU ---
