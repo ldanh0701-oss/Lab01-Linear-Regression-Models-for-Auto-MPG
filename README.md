@@ -47,7 +47,7 @@ pip install -r requirements.txt
 ### Bước 2: Khởi chạy Web App Streamlit
 Tiếp tục chạy lệnh sau tại thư mục gốc (nơi chứa tệp `app.py`):
 ```bash
-streamlit run app.py
+streamlit run app.py hoặc python -m streamlit run .\app.py
 ```
 Ứng dụng sẽ tự động mở trên trình duyệt tại địa chỉ: `http://localhost:8501`.
 
